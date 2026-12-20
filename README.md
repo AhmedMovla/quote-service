@@ -3,10 +3,8 @@
 A lightweight REST API developed for the Modern Software Engineering course.
 
 ## Group Information
+ Ahmed Movla
 
-- Group number: YOUR_GROUP_NUMBER
-- Member 1: Ahmed Movla
-- Member 2: TEAMMATE_FULL_NAME
 
 ## Technologies
 
